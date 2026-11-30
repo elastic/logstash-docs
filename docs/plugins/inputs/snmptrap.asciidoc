@@ -7,9 +7,9 @@
 ///////////////////////////////////////////
 START - GENERATED VARIABLES, DO NOT EDIT!
 ///////////////////////////////////////////
-:version: v4.3.1
-:release_date: 2026-05-20
-:changelog_url: https://github.com/logstash-plugins/logstash-integration-snmp/blob/v4.3.1/CHANGELOG.md
+:version: v4.5.0
+:release_date: 2026-10-08
+:changelog_url: https://github.com/logstash-plugins/logstash-integration-snmp/blob/v4.5.0/CHANGELOG.md
 :include_path: ../../../../logstash/docs/include
 ///////////////////////////////////////////
 END - GENERATED VARIABLES, DO NOT EDIT!
@@ -95,6 +95,7 @@ This plugin supports the following configuration options plus the <<plugins-{typ
 | <<plugins-{type}s-{plugin}-community>> |<<array,array>>|No
 | <<plugins-{type}s-{plugin}-ecs_compatibility>> |<<string,string>>|No
 | <<plugins-{type}s-{plugin}-host>> |<<string,string>>|No
+| <<plugins-{type}s-{plugin}-map_enum_values>> |<<boolean,boolean>>|No
 | <<plugins-{type}s-{plugin}-mib_paths>> |<<path,path>>|No
 | <<plugins-{type}s-{plugin}-oid_mapping_format>> |<<string,string>>, one of `["default", "ruby_snmp", "dotted_string"]`|No
 | <<plugins-{type}s-{plugin}-oid_map_field_values>> |<<boolean,boolean>>|Yes
@@ -180,6 +181,15 @@ Controls this plugin's compatibility with the {ecs-ref}[Elastic Common Schema (E
   * Default value is `"0.0.0.0"`
 
 The address to listen on.
+
+[id="plugins-{type}s-{plugin}-map_enum_values"]
+===== `map_enum_values`
+
+  * Value type is <<boolean,boolean>>
+  * Default value is `false`
+
+When enabled, integer values that have a named-number (enum) definition in the loaded MIBs
+are replaced with their textual name (for example, `ifOperStatus` `1` becomes `"up"`).
 
 [id="plugins-{type}s-{plugin}-mib_paths"]
 ===== `mib_paths`

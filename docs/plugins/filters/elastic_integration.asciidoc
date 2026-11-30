@@ -5,9 +5,9 @@
 ///////////////////////////////////////////
 START - GENERATED VARIABLES, DO NOT EDIT!
 ///////////////////////////////////////////
-:version: v9.5.8
+:version: v9.6.1
 :release_date: 2026-10-28
-:changelog_url: https://github.com/elastic/logstash-filter-elastic_integration/blob/v9.5.8/CHANGELOG.md
+:changelog_url: https://github.com/elastic/logstash-filter-elastic_integration/blob/v9.6.1/CHANGELOG.md
 :include_path: ../../../../logstash/docs/include
 ///////////////////////////////////////////
 END - GENERATED VARIABLES, DO NOT EDIT!
