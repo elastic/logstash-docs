@@ -5,6 +5,7 @@ include::{include_path}/version-list-intro.asciidoc[]
 
 |=======================================================================
 | Version | Release Date
+| <<v12.3.0-plugins-outputs-kafka,v12.3.0>> | 2026-12-01
 | <<v12.2.3-plugins-outputs-kafka,v12.2.3>> | 2026-11-27
 | <<v12.2.2-plugins-outputs-kafka,v12.2.2>> | 2026-11-05
 | <<v12.2.1-plugins-outputs-kafka,v12.2.1>> | 2026-10-28
@@ -123,6 +124,7 @@ include::{include_path}/version-list-intro.asciidoc[]
 | <<v6.2.0-plugins-outputs-kafka,v6.2.0>> | 2017-05-11
 |=======================================================================
 
+include::kafka-v12.3.0.asciidoc[]
 include::kafka-v12.2.3.asciidoc[]
 include::kafka-v12.2.2.asciidoc[]
 include::kafka-v12.2.1.asciidoc[]
