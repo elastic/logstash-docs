@@ -5,9 +5,9 @@
 ///////////////////////////////////////////
 START - GENERATED VARIABLES, DO NOT EDIT!
 ///////////////////////////////////////////
-:version: v4.7.0
-:release_date: 2022-03-04
-:changelog_url: https://github.com/logstash-plugins/logstash-filter-kv/blob/v4.7.0/CHANGELOG.md
+:version: v4.7.2
+:release_date: 2026-11-26
+:changelog_url: https://github.com/logstash-plugins/logstash-filter-kv/blob/v4.7.2/CHANGELOG.md
 :include_path: ../../../../logstash/docs/include
 ///////////////////////////////////////////
 END - GENERATED VARIABLES, DO NOT EDIT!
@@ -293,6 +293,8 @@ and recursively get more key-value pairs from it.
 The extra key-value pairs will be stored as subkeys of the root key.
 
 Default is not to recursive values.
+If a value nests deeper than 100 levels, the filter sets no fields from the source
+and tags the event with `tag_on_failure`.
 [source,ruby]
     filter {
       kv {
