@@ -5,6 +5,7 @@ include::{include_path}/version-list-intro.asciidoc[]
 
 |=======================================================================
 | Version | Release Date
+| <<v12.2.3-plugins-integrations-kafka,v12.2.3>> | 2026-11-27
 | <<v12.2.2-plugins-integrations-kafka,v12.2.2>> | 2026-11-05
 | <<v12.2.1-plugins-integrations-kafka,v12.2.1>> | 2026-10-28
 | <<v12.2.0-plugins-integrations-kafka,v12.2.0>> | 2026-10-28
@@ -27,6 +28,7 @@ include::{include_path}/version-list-intro.asciidoc[]
 | <<v12.0.2-plugins-integrations-kafka,v12.0.2>> | 2025-12-22
 | <<v12.0.1-plugins-integrations-kafka,v12.0.1>> | 2025-10-29
 | <<v12.0.0-plugins-integrations-kafka,v12.0.0>> | 2025-10-16
+| <<v11.8.16-plugins-integrations-kafka,v11.8.16>> | 2026-11-27
 | <<v11.8.15-plugins-integrations-kafka,v11.8.15>> | 2026-10-28
 | <<v11.8.14-plugins-integrations-kafka,v11.8.14>> | 2026-10-19
 | <<v11.8.13-plugins-integrations-kafka,v11.8.13>> | 2026-10-08
@@ -96,6 +98,7 @@ include::{include_path}/version-list-intro.asciidoc[]
 | <<v10.0.0-plugins-integrations-kafka,v10.0.0>> | 2019-10-15
 |=======================================================================
 
+include::kafka-v12.2.3.asciidoc[]
 include::kafka-v12.2.2.asciidoc[]
 include::kafka-v12.2.1.asciidoc[]
 include::kafka-v12.2.0.asciidoc[]
@@ -118,6 +121,7 @@ include::kafka-v12.0.3.asciidoc[]
 include::kafka-v12.0.2.asciidoc[]
 include::kafka-v12.0.1.asciidoc[]
 include::kafka-v12.0.0.asciidoc[]
+include::kafka-v11.8.16.asciidoc[]
 include::kafka-v11.8.15.asciidoc[]
 include::kafka-v11.8.14.asciidoc[]
 include::kafka-v11.8.13.asciidoc[]

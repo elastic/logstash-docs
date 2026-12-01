@@ -5,6 +5,7 @@ include::{include_path}/version-list-intro.asciidoc[]
 
 |=======================================================================
 | Version | Release Date
+| <<v4.7.2-plugins-filters-kv,v4.7.2>> | 2026-11-26
 | <<v4.7.0-plugins-filters-kv,v4.7.0>> | 2022-03-04
 | <<v4.6.0-plugins-filters-kv,v4.6.0>> | 2022-01-31
 | <<v4.5.0-plugins-filters-kv,v4.5.0>> | 2021-07-14
@@ -24,6 +25,7 @@ include::{include_path}/version-list-intro.asciidoc[]
 | <<v4.0.1-plugins-filters-kv,v4.0.1>> | 2017-06-23
 |=======================================================================
 
+include::kv-v4.7.2.asciidoc[]
 include::kv-v4.7.0.asciidoc[]
 include::kv-v4.6.0.asciidoc[]
 include::kv-v4.5.0.asciidoc[]
