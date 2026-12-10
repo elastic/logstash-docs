@@ -5,8 +5,10 @@ include::{include_path}/version-list-intro.asciidoc[]
 
 |=======================================================================
 | Version | Release Date
+| <<v9.6.2-plugins-filters-elastic_integration,v9.6.2>> | 2026-12-09
 | <<v9.6.1-plugins-filters-elastic_integration,v9.6.1>> | 2026-10-28
 | <<v9.6.0-plugins-filters-elastic_integration,v9.6.0>> | 2026-10-21
+| <<v9.5.9-plugins-filters-elastic_integration,v9.5.9>> | 2026-12-09
 | <<v9.5.8-plugins-filters-elastic_integration,v9.5.8>> | 2026-10-28
 | <<v9.5.7-plugins-filters-elastic_integration,v9.5.7>> | 2026-10-20
 | <<v9.5.6-plugins-filters-elastic_integration,v9.5.6>> | 2026-10-19
@@ -39,6 +41,7 @@ include::{include_path}/version-list-intro.asciidoc[]
 | <<v9.0.2-plugins-filters-elastic_integration,v9.0.2>> | 2025-07-16
 | <<v9.0.1-plugins-filters-elastic_integration,v9.0.1>> | 2025-06-28
 | <<v9.0.0-plugins-filters-elastic_integration,v9.0.0>> | 2025-04-28
+| <<v8.19.15-plugins-filters-elastic_integration,v8.19.15>> | 2026-12-09
 | <<v8.19.14-plugins-filters-elastic_integration,v8.19.14>> | 2026-10-28
 | <<v8.19.13-plugins-filters-elastic_integration,v8.19.13>> | 2026-10-20
 | <<v8.19.12-plugins-filters-elastic_integration,v8.19.12>> | 2026-10-19
@@ -81,8 +84,10 @@ include::{include_path}/version-list-intro.asciidoc[]
 | <<v0.0.1-plugins-filters-elastic_integration,v0.0.1>> | 2023-04-14
 |=======================================================================
 
+include::elastic_integration-v9.6.2.asciidoc[]
 include::elastic_integration-v9.6.1.asciidoc[]
 include::elastic_integration-v9.6.0.asciidoc[]
+include::elastic_integration-v9.5.9.asciidoc[]
 include::elastic_integration-v9.5.8.asciidoc[]
 include::elastic_integration-v9.5.7.asciidoc[]
 include::elastic_integration-v9.5.6.asciidoc[]
@@ -115,6 +120,7 @@ include::elastic_integration-v9.1.0.asciidoc[]
 include::elastic_integration-v9.0.2.asciidoc[]
 include::elastic_integration-v9.0.1.asciidoc[]
 include::elastic_integration-v9.0.0.asciidoc[]
+include::elastic_integration-v8.19.15.asciidoc[]
 include::elastic_integration-v8.19.14.asciidoc[]
 include::elastic_integration-v8.19.13.asciidoc[]
 include::elastic_integration-v8.19.12.asciidoc[]
